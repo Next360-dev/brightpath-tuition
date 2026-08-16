@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-purple: rgb(82, 0, 128);
+  --color-brand-green: rgb(9, 216, 154);
+  --color-brand-green-light: rgb(215, 253, 207);
+  --color-brand-yellow: rgb(252, 181, 32);
+  --color-brand-yellow-light: rgb(254, 238, 205);
+  --color-brand-gamboge: #E49B0F;
+  --color-brand-lavender: rgb(235, 225, 253);
+  --color-brand-dark-accent: rgb(15, 23, 42);
+  --color-neutral-background: rgb(252, 250, 237);
+  --color-text-primary: rgb(0, 0, 0);
+  --color-text-secondary: rgb(87, 87, 87);
+
+  --font-primary: "Plus Jakarta Sans", sans-serif;
+  --font-secondary: "Nunito Sans", sans-serif;
+
+  --radius-xl: 20px;
+  --radius-2xl: 40px;
+  --radius-full: 100px;
+
+  --animate-spin-slow: spin 10s linear infinite;
+  --animate-marquee: marquee 30s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+/* ── Scroll Reveal ── */
+
+.animate-on-scroll-hidden {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.animate-from-left {
+  opacity: 0;
+  transform: translateX(-100px);
+  transition: all 1s ease-out;
+}
+
+.animate-from-right {
+  opacity: 0;
+  transform: translateX(100px);
+  transition: all 1s ease-out;
+}
+
+.animate-on-scroll-visible {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* ── Slow Spin ── */
+
+.animation-spin-slow {
+  animation: spin 12s linear infinite;
+}
+
+.animation-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* ── Button Slide ── */
+
+.btn-hover-slide {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s;
+}
+
+.btn-hover-slide .button-text-wrap {
+  position: relative;
+  height: 1.5rem;
+  overflow: hidden;
+}
+
+.btn-hover-slide .button-text {
+  transition: transform 0.3s;
+}
+
+.btn-hover-slide:hover .button-text {
+  transform: translateY(-1.5rem);
+}
+
+/* ── Sticky Card ── */
+
+.sticky-card {
+  position: sticky;
+  top: 2.5rem;
+}
+
+/* ── Text Outline ── */
+
+.text-outline {
+  -webkit-text-stroke: 1px black;
+  color: transparent;
+}
+
+/* ── Body ── */
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
